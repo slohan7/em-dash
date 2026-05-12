@@ -1,6 +1,6 @@
-import { Claim, ConfidenceLevel } from "../claims/claimTypes";
-import { hasUsableEvidence } from "../claims/claimUtils";
-import { deriveLowestConfidence } from "../claims/evidencePolicy";
+import { Claim, ConfidenceLevel } from "@/lib/claims/claimTypes";
+import { hasUsableEvidence } from "@/lib/claims/claimUtils";
+import { deriveLowestConfidence } from "@/lib/claims/evidencePolicy";
 import { ScoreCompanyInput, ScoreResult } from "./scoringTypes";
 
 function evaluateAnalystView(params: {

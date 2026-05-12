@@ -1,5 +1,5 @@
-import { Claim } from "../../../lib/claims/claimTypes";
-import { TIER_ONE_FIELDS } from "../../../lib/claims/evidencePolicy";
+import { Claim } from "@/lib/claims/claimTypes";
+import { TIER_ONE_FIELDS } from "@/lib/claims/evidencePolicy";
 
 type ClaimInput = Omit<Claim, "entityType">;
 

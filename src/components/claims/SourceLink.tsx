@@ -1,4 +1,4 @@
-import { Source } from "../../lib/claims/claimTypes";
+import { Source } from "@/lib/claims/claimTypes";
 
 export function SourceLink({ source }: { source?: Source }) {
   if (!source) return <span>Source unavailable</span>;

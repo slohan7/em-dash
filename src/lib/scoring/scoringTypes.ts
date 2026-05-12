@@ -1,4 +1,4 @@
-import { AnalystView, Claim, Company, ConfidenceLevel } from "../claims/claimTypes";
+import { AnalystView, Claim, Company, ConfidenceLevel } from "@/lib/claims/claimTypes";
 
 export interface DimensionEvaluation {
   score: number;

@@ -1,4 +1,4 @@
-import { ScoreResult } from "../../lib/scoring/scoringTypes";
+import { ScoreResult } from "@/lib/scoring/scoringTypes";
 
 export function ScoreBreakdown({ result }: { result: ScoreResult }) {
   return (

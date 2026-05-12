@@ -1,5 +1,5 @@
-import { Claim } from "../../lib/claims/claimTypes";
-import { ClaimList } from "../claims/ClaimList";
+import { Claim } from "@/lib/claims/claimTypes";
+import { ClaimList } from "@/components/claims/ClaimList";
 
 export function SourceBackedFacts({ claims }: { claims: Claim[] }) {
   return (

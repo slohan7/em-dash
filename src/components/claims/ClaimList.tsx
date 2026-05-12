@@ -1,5 +1,5 @@
-import { Claim } from "../../lib/claims/claimTypes";
-import { getSourceById } from "../../lib/claims/claimUtils";
+import { Claim } from "@/lib/claims/claimTypes";
+import { getSourceById } from "@/lib/claims/claimUtils";
 import { CompositeEvidenceBadge } from "./CompositeEvidenceBadge";
 import { SourceLink } from "./SourceLink";
 
