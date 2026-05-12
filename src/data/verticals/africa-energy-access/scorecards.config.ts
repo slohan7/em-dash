@@ -1,4 +1,4 @@
-import { Scorecard } from "../../../lib/scoring/scoringTypes";
+import { Scorecard } from "@/lib/scoring/scoringTypes";
 
 function simpleDimensionScore(params: {
   prioritizedFields: string[];

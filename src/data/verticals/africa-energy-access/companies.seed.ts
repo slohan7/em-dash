@@ -1,4 +1,4 @@
-import { Company } from "../../../lib/claims/claimTypes";
+import { Company } from "@/lib/claims/claimTypes";
 
 export const companies: Company[] = [
   {
@@ -7,6 +7,8 @@ export const companies: Company[] = [
     name: "M-KOPA",
     subsectorId: "paygo",
     countryIds: ["kenya", "nigeria"],
+    hqCountryId: "kenya",
+    primaryMarketGeography: "kenya",
     website: "https://m-kopa.com",
     description: "PAYGo-enabled asset financing platform with significant East and West Africa exposure.",
   },
@@ -16,6 +18,8 @@ export const companies: Company[] = [
     name: "Husk Power Systems",
     subsectorId: "mini_grid",
     countryIds: ["nigeria"],
+    hqCountryId: "nigeria",
+    primaryMarketGeography: "nigeria",
     website: "https://huskpowersystems.com",
     description: "Hybrid mini-grid developer and operator serving peri-urban and rural communities.",
   },
@@ -25,6 +29,7 @@ export const companies: Company[] = [
     name: "CrossBoundary Energy",
     subsectorId: "mini_grid",
     countryIds: ["kenya", "nigeria"],
+    primaryMarketGeography: "kenya",
     website: "https://crossboundaryenergy.com",
     description: "Commercial and industrial distributed energy investor and operator.",
   },
@@ -34,6 +39,8 @@ export const companies: Company[] = [
     name: "Sun King / Greenlight Planet",
     subsectorId: "paygo",
     countryIds: ["kenya", "nigeria"],
+    hqCountryId: "kenya",
+    primaryMarketGeography: "kenya",
     website: "https://sunking.com",
     description: "PAYGo solar and appliance financing company operating in multiple African markets.",
   },
@@ -43,6 +50,8 @@ export const companies: Company[] = [
     name: "PowerGen Renewable Energy",
     subsectorId: "mini_grid",
     countryIds: ["kenya", "nigeria"],
+    hqCountryId: "kenya",
+    primaryMarketGeography: "kenya",
     website: "https://powergen-re.com",
     description: "Distributed utility platform focused on mini-grids and renewable-powered energy services.",
     analystViewOverride: {

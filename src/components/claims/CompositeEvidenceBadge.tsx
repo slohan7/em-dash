@@ -1,5 +1,5 @@
-import { Claim } from "../../lib/claims/claimTypes";
-import { getLowestConfidence } from "../../lib/claims/claimUtils";
+import { Claim } from "@/lib/claims/claimTypes";
+import { getLowestConfidence } from "@/lib/claims/claimUtils";
 import { ConfidenceBadge } from "./ConfidenceBadge";
 import { EvidenceBadge } from "./EvidenceBadge";
 

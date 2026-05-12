@@ -1,30 +1,11 @@
-import Link from "next/link";
-import { companies } from "../data/verticals/africa-energy-access/companies.seed";
+import type { Metadata } from "next";
+import GlobeView from "@/components/globe/GlobeView";
+
+export const metadata: Metadata = {
+  title: "Frontier Signal OS",
+  description: "Interactive investment globe — explore companies by country.",
+};
 
 export default function HomePage() {
-  return (
-    <main style={{ padding: 24 }}>
-      <h1>Frontier Signal OS — Phase 1</h1>
-      <p>
-        Africa Energy Access research architecture with evidence-backed claims and separate
-        bankability vs venture scalability scorecards.
-      </p>
-      <ul>
-        <li>
-          <Link href="/watchlist">Open watchlist</Link>
-        </li>
-        <li>
-          <Link href="/methodology">Read methodology</Link>
-        </li>
-      </ul>
-      <h2>Seed companies</h2>
-      <ul>
-        {companies.map((company) => (
-          <li key={company.id}>
-            <Link href={`/companies/${company.slug}`}>{company.name}</Link>
-          </li>
-        ))}
-      </ul>
-    </main>
-  );
+  return <GlobeView />;
 }

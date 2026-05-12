@@ -1,4 +1,4 @@
-import { EvidenceType } from "../../lib/claims/claimTypes";
+import { EvidenceType } from "@/lib/claims/claimTypes";
 
 const COLORS: Record<EvidenceType, string> = {
   verified_primary_source: "#0f766e",

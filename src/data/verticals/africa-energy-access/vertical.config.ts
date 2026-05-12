@@ -1,4 +1,4 @@
-import { Vertical } from "../../../lib/claims/claimTypes";
+import { Vertical } from "@/lib/claims/claimTypes";
 
 export const africaEnergyAccessVertical: Vertical = {
   id: "africa_energy_access",

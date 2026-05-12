@@ -1,4 +1,4 @@
-import { ConfidenceLevel } from "../../lib/claims/claimTypes";
+import { ConfidenceLevel } from "@/lib/claims/claimTypes";
 
 const COLORS: Record<ConfidenceLevel, string> = {
   high: "#166534",

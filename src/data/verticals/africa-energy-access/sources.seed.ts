@@ -1,4 +1,4 @@
-import { Source } from "../../../lib/claims/claimTypes";
+import { Source } from "@/lib/claims/claimTypes";
 
 export const sources: Source[] = [
   {

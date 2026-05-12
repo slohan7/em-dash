@@ -1,7 +1,7 @@
-import { scorecards } from "../../data/verticals/africa-energy-access/scorecards.config";
-import { getMissingTierOneFields } from "../../lib/claims/claimUtils";
-import { Claim, Company } from "../../lib/claims/claimTypes";
-import { scoreCompany } from "../../lib/scoring/scoringEngine";
+import { scorecards } from "@/data/verticals/africa-energy-access/scorecards.config";
+import { getMissingTierOneFields } from "@/lib/claims/claimUtils";
+import { Claim, Company } from "@/lib/claims/claimTypes";
+import { scoreCompany } from "@/lib/scoring/scoringEngine";
 import { ScoreBreakdown } from "./ScoreBreakdown";
 import { CompanySnapshot } from "./CompanySnapshot";
 import { SourceBackedFacts } from "./SourceBackedFacts";

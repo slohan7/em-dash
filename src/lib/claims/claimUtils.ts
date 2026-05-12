@@ -1,5 +1,5 @@
-import { claims } from "../../data/verticals/africa-energy-access/claims.seed";
-import { sources } from "../../data/verticals/africa-energy-access/sources.seed";
+import { claims } from "@/data/verticals/africa-energy-access/claims.seed";
+import { sources } from "@/data/verticals/africa-energy-access/sources.seed";
 import { Claim, ConfidenceLevel, Source } from "./claimTypes";
 import { deriveLowestConfidence, TIER_ONE_FIELDS } from "./evidencePolicy";
 

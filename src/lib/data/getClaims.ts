@@ -1,4 +1,4 @@
-import { claims } from "../../data/verticals/africa-energy-access/claims.seed";
+import { claims } from "@/data/verticals/africa-energy-access/claims.seed";
 
 export function getClaims(companyId?: string) {
   if (!companyId) return claims;
